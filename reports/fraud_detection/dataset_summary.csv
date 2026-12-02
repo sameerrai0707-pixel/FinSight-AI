@@ -1,0 +1,2 @@
+total_transactions,fraud_transactions,legitimate_transactions,fraud_percentage,total_missing_values,duplicate_rows
+284807,492,284315,0.1727485630620034,0,1081
