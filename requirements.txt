@@ -12,3 +12,4 @@ langchain-core
 langchain-ollama
 python-multipart
 xgboost
+langchain-openrouter
